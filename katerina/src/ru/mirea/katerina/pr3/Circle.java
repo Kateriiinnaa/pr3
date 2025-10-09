@@ -1,6 +1,5 @@
 package ru.mirea.katerina.pr3;
 
-import java.awt.*;
 
 public class Circle extends Shape {
     protected double radius;
